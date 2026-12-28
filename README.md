@@ -104,3 +104,4 @@ Running `python -m identity_linker` produces:
 - **Actual Time Spent:** I spent approximately 2 to 2.5 hours (2:00–2:30 hrs) working on this assignment. I used AI tools to assist with the project development; however, a significant portion of my time was dedicated to researching concepts, understanding the requirements, exploring possible solutions, and clarifying my doubts through AI-assisted discussions.
 - **AI / tool disclosure:** This prototype, test suite, critique draft, and README were generated with AI assistance (Google Antigravity / Gemini and Nova) based on the 4-page assessment PDF. No external API calls, model training, web scraping, or credentials are used at runtime; the entire submission runs offline using Python's standard library.
 # clickorbit
+# clickorbit
