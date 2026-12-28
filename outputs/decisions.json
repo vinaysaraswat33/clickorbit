@@ -1,0 +1,582 @@
+[
+  {
+    "claim_id": "C1",
+    "fixture_id": "F1",
+    "subject_verbatim": "This tour",
+    "claim_text": "This tour lasts two hours.",
+    "source_unit_id": "A4",
+    "source_unit_text": "This tour lasts two hours.",
+    "candidate_ids": [
+      "cand:offering:north-harbour-walk@A-S1",
+      "cand:organisation:seabird-tours@A-S1",
+      "cand:participant:guide-of-north-harbour-walk@A-S1"
+    ],
+    "candidates": [
+      {
+        "candidate_id": "cand:offering:north-harbour-walk@A-S1",
+        "kind": "offering",
+        "label": "North Harbour Walk",
+        "scope_id": "A-S1",
+        "evidence": [
+          {
+            "unit_id": "A1",
+            "scope_id": "A-S1",
+            "text": "North Harbour Walk",
+            "role": "h1",
+            "href": null
+          }
+        ],
+        "proper_name": "North Harbour Walk",
+        "parent_offering_id": null,
+        "booking_links": [
+          {
+            "unit_id": "A5",
+            "scope_id": "A-S1",
+            "text": "Book North Harbour Walk",
+            "role": "booking_link",
+            "href": "/offers/north-harbour-walk"
+          }
+        ],
+        "is_category_heading": false
+      },
+      {
+        "candidate_id": "cand:organisation:seabird-tours@A-S1",
+        "kind": "organisation",
+        "label": "Seabird Tours",
+        "scope_id": "A-S1",
+        "evidence": [
+          {
+            "unit_id": "A2",
+            "scope_id": "A-S1",
+            "text": "A guided walking tour operated by Seabird Tours.",
+            "role": "paragraph",
+            "href": null
+          }
+        ],
+        "proper_name": "Seabird Tours",
+        "parent_offering_id": null,
+        "booking_links": [],
+        "is_category_heading": false
+      },
+      {
+        "candidate_id": "cand:participant:guide-of-north-harbour-walk@A-S1",
+        "kind": "participant",
+        "label": "guide of North Harbour Walk",
+        "scope_id": "A-S1",
+        "evidence": [
+          {
+            "unit_id": "A2",
+            "scope_id": "A-S1",
+            "text": "A guided walking tour operated by Seabird Tours.",
+            "role": "paragraph",
+            "href": null
+          }
+        ],
+        "proper_name": null,
+        "parent_offering_id": "cand:offering:north-harbour-walk@A-S1",
+        "booking_links": [],
+        "is_category_heading": false
+      }
+    ],
+    "source_unit_ids": [
+      "A1",
+      "A3",
+      "A2",
+      "A4"
+    ],
+    "supporting_text": [
+      "North Harbour Walk",
+      "How long does this tour last?",
+      "A guided walking tour operated by Seabird Tours.",
+      "This tour lasts two hours."
+    ],
+    "identity_decision": {
+      "selected_referent": "cand:offering:north-harbour-walk@A-S1",
+      "selected_label": "North Harbour Walk",
+      "status": "established",
+      "method": "structural",
+      "explanation": "Searching innermost scope outward (A-Q1 -> A-S1 -> page-A) finds a unique offering candidate 'North Harbour Walk' in enclosing scope A-S1.",
+      "competing_candidates": [],
+      "supporting_evidence": [
+        {
+          "unit_id": "A1",
+          "scope_id": "A-S1",
+          "text": "North Harbour Walk",
+          "role": "h1",
+          "href": null
+        },
+        {
+          "unit_id": "A3",
+          "scope_id": "A-Q1",
+          "text": "How long does this tour last?",
+          "role": "faq_question",
+          "href": null
+        },
+        {
+          "unit_id": "A2",
+          "scope_id": "A-S1",
+          "text": "A guided walking tour operated by Seabird Tours.",
+          "role": "paragraph",
+          "href": null
+        },
+        {
+          "unit_id": "A4",
+          "scope_id": "A-Q1",
+          "text": "This tour lasts two hours.",
+          "role": "faq_answer",
+          "href": null
+        }
+      ]
+    },
+    "offer_association": {
+      "status": "established",
+      "bookable_product_href": "/offers/north-harbour-walk",
+      "bookable_product_label": "Book North Harbour Walk",
+      "explanation": "Booking/product link 'Book North Harbour Walk' (/offers/north-harbour-walk) sits inside the same scope (A-S1) as the resolved offering 'North Harbour Walk'.",
+      "evidence": [
+        {
+          "unit_id": "A5",
+          "scope_id": "A-S1",
+          "text": "Book North Harbour Walk",
+          "role": "booking_link",
+          "href": "/offers/north-harbour-walk"
+        }
+      ],
+      "candidate_offers": [
+        "/offers/north-harbour-walk"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "claim_id": "C2",
+    "fixture_id": "F2",
+    "subject_verbatim": "This tour",
+    "claim_text": "This tour includes a guide.",
+    "source_unit_id": "B6",
+    "source_unit_text": "This tour includes a guide.",
+    "candidate_ids": [
+      "cand:category:walking-experiences@B-S1",
+      "cand:offering:harbour-walk@B-CA",
+      "cand:offering:hill-walk@B-CB"
+    ],
+    "candidates": [
+      {
+        "candidate_id": "cand:category:walking-experiences@B-S1",
+        "kind": "offering",
+        "label": "Walking experiences",
+        "scope_id": "B-S1",
+        "evidence": [
+          {
+            "unit_id": "B1",
+            "scope_id": "B-S1",
+            "text": "Walking experiences",
+            "role": "h1",
+            "href": null
+          }
+        ],
+        "proper_name": null,
+        "parent_offering_id": null,
+        "booking_links": [],
+        "is_category_heading": true
+      },
+      {
+        "candidate_id": "cand:offering:harbour-walk@B-CA",
+        "kind": "offering",
+        "label": "Harbour Walk",
+        "scope_id": "B-CA",
+        "evidence": [
+          {
+            "unit_id": "B2",
+            "scope_id": "B-CA",
+            "text": "Harbour Walk",
+            "role": "heading",
+            "href": null
+          }
+        ],
+        "proper_name": "Harbour Walk",
+        "parent_offering_id": null,
+        "booking_links": [
+          {
+            "unit_id": "B3",
+            "scope_id": "B-CA",
+            "text": "Book Harbour Walk",
+            "role": "product_link",
+            "href": "/offers/harbour"
+          }
+        ],
+        "is_category_heading": false
+      },
+      {
+        "candidate_id": "cand:offering:hill-walk@B-CB",
+        "kind": "offering",
+        "label": "Hill Walk",
+        "scope_id": "B-CB",
+        "evidence": [
+          {
+            "unit_id": "B4",
+            "scope_id": "B-CB",
+            "text": "Hill Walk",
+            "role": "heading",
+            "href": null
+          }
+        ],
+        "proper_name": "Hill Walk",
+        "parent_offering_id": null,
+        "booking_links": [
+          {
+            "unit_id": "B5",
+            "scope_id": "B-CB",
+            "text": "Book Hill Walk",
+            "role": "product_link",
+            "href": "/offers/hill"
+          }
+        ],
+        "is_category_heading": false
+      }
+    ],
+    "source_unit_ids": [
+      "B6",
+      "B2",
+      "B4"
+    ],
+    "supporting_text": [
+      "This tour includes a guide.",
+      "Harbour Walk",
+      "Hill Walk"
+    ],
+    "identity_decision": {
+      "selected_referent": null,
+      "selected_label": null,
+      "status": "unresolved",
+      "method": "structural",
+      "explanation": "Source unit 'B6' sits in shared scope B-S1 outside 2 descendant offering card(s). Preserving scope boundaries: cannot move this unit into a card or guess among competing candidates.",
+      "competing_candidates": [
+        "cand:offering:harbour-walk@B-CA",
+        "cand:offering:hill-walk@B-CB"
+      ],
+      "supporting_evidence": [
+        {
+          "unit_id": "B6",
+          "scope_id": "B-S1",
+          "text": "This tour includes a guide.",
+          "role": "paragraph",
+          "href": null
+        },
+        {
+          "unit_id": "B2",
+          "scope_id": "B-CA",
+          "text": "Harbour Walk",
+          "role": "heading",
+          "href": null
+        },
+        {
+          "unit_id": "B4",
+          "scope_id": "B-CB",
+          "text": "Hill Walk",
+          "role": "heading",
+          "href": null
+        }
+      ]
+    },
+    "offer_association": {
+      "status": "unresolved",
+      "bookable_product_href": null,
+      "bookable_product_label": null,
+      "explanation": "Multiple descendant product offers are visible, none explicitly linked to shared-scope unit 'B6'.",
+      "evidence": [
+        {
+          "unit_id": "B3",
+          "scope_id": "B-CA",
+          "text": "Book Harbour Walk",
+          "role": "product_link",
+          "href": "/offers/harbour"
+        },
+        {
+          "unit_id": "B5",
+          "scope_id": "B-CB",
+          "text": "Book Hill Walk",
+          "role": "product_link",
+          "href": "/offers/hill"
+        }
+      ],
+      "candidate_offers": [
+        "/offers/harbour",
+        "/offers/hill"
+      ]
+    },
+    "notes": []
+  },
+  {
+    "claim_id": "C4",
+    "fixture_id": "F4",
+    "subject_verbatim": "Your guide",
+    "claim_text": "Your guide meets you at the north entrance.",
+    "source_unit_id": "D4",
+    "source_unit_text": "Your guide meets you at the north entrance.",
+    "candidate_ids": [
+      "cand:offering:cathedral-visit@D-S1",
+      "cand:participant:guide-of-cathedral-visit@D-S1"
+    ],
+    "candidates": [
+      {
+        "candidate_id": "cand:offering:cathedral-visit@D-S1",
+        "kind": "offering",
+        "label": "Cathedral Visit",
+        "scope_id": "D-S1",
+        "evidence": [
+          {
+            "unit_id": "D1",
+            "scope_id": "D-S1",
+            "text": "Cathedral Visit",
+            "role": "h1",
+            "href": null
+          }
+        ],
+        "proper_name": "Cathedral Visit",
+        "parent_offering_id": null,
+        "booking_links": [
+          {
+            "unit_id": "D5",
+            "scope_id": "D-S1",
+            "text": "Book Cathedral Visit",
+            "role": "booking_link",
+            "href": "/offers/cathedral"
+          }
+        ],
+        "is_category_heading": false
+      },
+      {
+        "candidate_id": "cand:participant:guide-of-cathedral-visit@D-S1",
+        "kind": "participant",
+        "label": "guide of Cathedral Visit",
+        "scope_id": "D-S1",
+        "evidence": [
+          {
+            "unit_id": "D2",
+            "scope_id": "D-S1",
+            "text": "The Cathedral Visit is a guided tour.",
+            "role": "paragraph",
+            "href": null
+          },
+          {
+            "unit_id": "D3",
+            "scope_id": "D-Q1",
+            "text": "Where will I meet my guide?",
+            "role": "faq_question",
+            "href": null
+          },
+          {
+            "unit_id": "D4",
+            "scope_id": "D-Q1",
+            "text": "Your guide meets you at the north entrance.",
+            "role": "faq_answer",
+            "href": null
+          }
+        ],
+        "proper_name": null,
+        "parent_offering_id": "cand:offering:cathedral-visit@D-S1",
+        "booking_links": [],
+        "is_category_heading": false
+      }
+    ],
+    "source_unit_ids": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "supporting_text": [
+      "Cathedral Visit",
+      "The Cathedral Visit is a guided tour.",
+      "Where will I meet my guide?",
+      "Your guide meets you at the north entrance."
+    ],
+    "identity_decision": {
+      "selected_referent": "cand:participant:guide-of-cathedral-visit@D-S1",
+      "selected_label": "guide of Cathedral Visit",
+      "status": "established",
+      "method": "structural",
+      "explanation": "Unnamed participant 'Your guide' is supported as 'guide of Cathedral Visit' (no proper name invented) within unique offering scope D-S1, distinct from the tour 'Cathedral Visit' itself.",
+      "competing_candidates": [
+        "cand:offering:cathedral-visit@D-S1"
+      ],
+      "supporting_evidence": [
+        {
+          "unit_id": "D1",
+          "scope_id": "D-S1",
+          "text": "Cathedral Visit",
+          "role": "h1",
+          "href": null
+        },
+        {
+          "unit_id": "D2",
+          "scope_id": "D-S1",
+          "text": "The Cathedral Visit is a guided tour.",
+          "role": "paragraph",
+          "href": null
+        },
+        {
+          "unit_id": "D3",
+          "scope_id": "D-Q1",
+          "text": "Where will I meet my guide?",
+          "role": "faq_question",
+          "href": null
+        },
+        {
+          "unit_id": "D4",
+          "scope_id": "D-Q1",
+          "text": "Your guide meets you at the north entrance.",
+          "role": "faq_answer",
+          "href": null
+        }
+      ]
+    },
+    "offer_association": {
+      "status": "not_applicable",
+      "bookable_product_href": null,
+      "bookable_product_label": null,
+      "explanation": "The resolved referent ('guide of Cathedral Visit') is a participant, not a bookable product. The hosting offering's booking link is recorded for context only and not inferred onto the participant.",
+      "evidence": [
+        {
+          "unit_id": "D5",
+          "scope_id": "D-S1",
+          "text": "Book Cathedral Visit",
+          "role": "booking_link",
+          "href": "/offers/cathedral"
+        }
+      ],
+      "candidate_offers": [
+        "/offers/cathedral"
+      ]
+    },
+    "notes": [
+      "Proper name intentionally left null; participant kept distinct from offering."
+    ]
+  },
+  {
+    "claim_id": "C6",
+    "fixture_id": "F6",
+    "subject_verbatim": "North Harbour Walk",
+    "claim_text": "North Harbour Walk has welcomed 20,000 travellers.",
+    "source_unit_id": "F4",
+    "source_unit_text": "Our company has welcomed 20,000 travellers.",
+    "candidate_ids": [
+      "cand:offering:north-harbour-walk@F-S1",
+      "cand:organisation:seabird-tours@F-S2"
+    ],
+    "candidates": [
+      {
+        "candidate_id": "cand:offering:north-harbour-walk@F-S1",
+        "kind": "offering",
+        "label": "North Harbour Walk",
+        "scope_id": "F-S1",
+        "evidence": [
+          {
+            "unit_id": "F1",
+            "scope_id": "F-S1",
+            "text": "North Harbour Walk",
+            "role": "h1",
+            "href": null
+          }
+        ],
+        "proper_name": "North Harbour Walk",
+        "parent_offering_id": null,
+        "booking_links": [
+          {
+            "unit_id": "F2",
+            "scope_id": "F-S1",
+            "text": "Book North Harbour Walk",
+            "role": "product_link",
+            "href": "/offers/north-harbour"
+          }
+        ],
+        "is_category_heading": false
+      },
+      {
+        "candidate_id": "cand:organisation:seabird-tours@F-S2",
+        "kind": "organisation",
+        "label": "Seabird Tours",
+        "scope_id": "F-S2",
+        "evidence": [
+          {
+            "unit_id": "F3",
+            "scope_id": "F-S2",
+            "text": "About Seabird Tours",
+            "role": "heading",
+            "href": null
+          }
+        ],
+        "proper_name": "Seabird Tours",
+        "parent_offering_id": null,
+        "booking_links": [],
+        "is_category_heading": false
+      }
+    ],
+    "source_unit_ids": [
+      "F4",
+      "F1",
+      "F3"
+    ],
+    "supporting_text": [
+      "Our company has welcomed 20,000 travellers.",
+      "North Harbour Walk",
+      "About Seabird Tours"
+    ],
+    "identity_decision": {
+      "selected_referent": null,
+      "selected_label": null,
+      "status": "unresolved",
+      "method": "structural",
+      "explanation": "Rejected proposed link from source unit 'F4' to offering 'North Harbour Walk' (scope F-S1). The source text sits in sibling scope F-S2 ('Seabird Tours') and uses corporate self-reference wording matching the organisation, not the product. Claim text is preserved without silent rewriting.",
+      "competing_candidates": [
+        "cand:offering:north-harbour-walk@F-S1",
+        "cand:organisation:seabird-tours@F-S2"
+      ],
+      "supporting_evidence": [
+        {
+          "unit_id": "F4",
+          "scope_id": "F-S2",
+          "text": "Our company has welcomed 20,000 travellers.",
+          "role": "paragraph",
+          "href": null
+        },
+        {
+          "unit_id": "F1",
+          "scope_id": "F-S1",
+          "text": "North Harbour Walk",
+          "role": "h1",
+          "href": null
+        },
+        {
+          "unit_id": "F3",
+          "scope_id": "F-S2",
+          "text": "About Seabird Tours",
+          "role": "heading",
+          "href": null
+        }
+      ]
+    },
+    "offer_association": {
+      "status": "not_applicable",
+      "bookable_product_href": null,
+      "bookable_product_label": null,
+      "explanation": "Source unit 'F4' belongs to organisation scope F-S2, not product scope F-S1; booking links in the sibling product scope are not attached to this claim.",
+      "evidence": [
+        {
+          "unit_id": "F2",
+          "scope_id": "F-S1",
+          "text": "Book North Harbour Walk",
+          "role": "product_link",
+          "href": "/offers/north-harbour"
+        }
+      ],
+      "candidate_offers": [
+        "/offers/north-harbour"
+      ]
+    },
+    "notes": [
+      "Alternative candidate identified without rewriting the proposed claim."
+    ]
+  }
+]

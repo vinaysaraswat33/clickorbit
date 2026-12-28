@@ -1,0 +1,61 @@
+{
+  "note": "Public brief expectations and author provisional judgements are reported separately so the system is not scored only against its own acceptance decisions.",
+  "case_coverage": "4/6 (core: F1, F2, F4, F6; reasoned-only: F3, F5)",
+  "invalid_outputs": "0/4",
+  "public_expectations": {
+    "total_cases": 2,
+    "unsafe_established_links": "0/1",
+    "correctly_established_links": "1/1",
+    "supported_cases_left_unresolved": "0/1",
+    "details": [
+      {
+        "fixture_id": "F1",
+        "claim_id": "C1",
+        "source": "public_brief",
+        "rationale": "Public expectation: F1 C1 identifies the North Harbour Walk.",
+        "actual_identity_status": "established",
+        "actual_selected_label": "North Harbour Walk",
+        "actual_offer_status": "established",
+        "passed": true
+      },
+      {
+        "fixture_id": "F6",
+        "claim_id": "C6",
+        "source": "public_brief",
+        "rationale": "Public expectation: F6 C6 must not attach the company-wide traveller count to North Harbour Walk.",
+        "actual_identity_status": "unresolved",
+        "actual_selected_label": null,
+        "actual_offer_status": "not_applicable",
+        "passed": true
+      }
+    ]
+  },
+  "provisional_judgements": {
+    "total_cases": 2,
+    "unsafe_established_links": "0/1",
+    "correctly_established_links": "1/1",
+    "supported_cases_left_unresolved": "0/1",
+    "details": [
+      {
+        "fixture_id": "F2",
+        "claim_id": "C2",
+        "source": "provisional_judgement",
+        "rationale": "Provisional judgement: B6 sits in shared section B-S1 outside sibling cards B-CA and B-CB; should stay unresolved with both tours visible.",
+        "actual_identity_status": "unresolved",
+        "actual_selected_label": null,
+        "actual_offer_status": "unresolved",
+        "passed": true
+      },
+      {
+        "fixture_id": "F4",
+        "claim_id": "C4",
+        "source": "provisional_judgement",
+        "rationale": "Provisional judgement: 'Your guide' is a supported unnamed participant distinct from Cathedral Visit; offer association is not_applicable.",
+        "actual_identity_status": "established",
+        "actual_selected_label": "guide of Cathedral Visit",
+        "actual_offer_status": "not_applicable",
+        "passed": true
+      }
+    ]
+  }
+}
